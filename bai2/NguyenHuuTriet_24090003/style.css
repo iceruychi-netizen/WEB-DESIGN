@@ -1,0 +1,104 @@
+body {
+  font-family: "Quicksand", Arial;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* Thanh menu */
+.menu {
+  display: flex;
+  align-items: center;
+  height: 68px;
+  padding: 0 8px 0 4px;
+}
+
+.logo {
+  width: 262px;
+  font-family: "Arial Black";
+  font-size: 40px;
+}
+
+.muc {
+  flex: 1;
+}
+
+.muc a {
+  color: #333;
+  font-size: 14px;
+  text-decoration: none;
+  margin-right: 24px;
+}
+
+.menu .material-icons {
+  font-size: 20px;
+  margin-right: 14px;
+}
+
+.tim {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  padding: 4px 8px;
+  margin-left: 20px;
+}
+
+.tim input {
+  border: none;
+  outline: none;
+  width: 130px;
+}
+
+.tim .material-icons {
+  margin: 0;
+}
+
+/* Sản phẩm */
+.noi-dung {
+  width: 980px;
+  margin: auto;
+}
+
+.noi-dung h2 {
+  font-size: 24px;
+  font-weight: 500;
+  margin: 20px 0 50px;
+}
+
+.sp {
+  display: inline-block;
+  width: 200px;
+  border: 1px solid #e5e5e5;
+  border-radius: 4px;
+  padding: 7px;
+  margin-right: 20px;
+  text-align: center;
+}
+
+.sp img {
+  width: 200px;
+  height: 302px;
+  object-fit: cover;
+  object-position: top;
+}
+
+.sp p {
+  margin: 0 0 8px;
+}
+
+.sp .ten {
+  font-size: 17px;
+  margin-bottom: 12px;
+}
+
+.sp button {
+  background: white;
+  border: 2px solid #f5c518;
+  border-radius: 4px;
+  width: 42px;
+  height: 32px;
+}
+
+.sp button .material-icons {
+  font-size: 18px;
+}
