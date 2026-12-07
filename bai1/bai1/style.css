@@ -1,0 +1,91 @@
+body {
+  font-family: Arial;
+  font-size: 13px;
+}
+
+.khung {
+  width: 970px;
+  border: 2px solid #3cc7b4;
+}
+
+/* Tiêu đề + menu */
+.dau {
+  display: flex;
+  border-bottom: 1px solid #999;
+  padding: 0 10px;
+}
+
+.dau h2 {
+  width: 297px;
+  font-size: 18px;
+  font-weight: normal;
+  border-bottom: 2px solid black;
+  margin: 18px 30px 8px 0;
+  padding-bottom: 6px;
+}
+
+.dau a {
+  color: #337ab7;
+  text-decoration: none;
+  margin: 10px 22px 0 0;
+}
+
+/* Nội dung chia cột */
+.than {
+  display: flex;
+}
+
+.sp {
+  width: 220px;
+  margin: 8px 10px 0;
+}
+
+.sp img {
+  width: 198px;
+  height: 286px;
+  object-fit: cover;
+  margin-left: 8px;
+}
+
+.ten {
+  font-size: 14px;
+  border-bottom: 1px solid #eee;
+  padding: 6px 0 15px;
+}
+
+.sp button {
+  display: block;
+  margin: 2px 0 0 auto;
+  background: #d9534f;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  padding: 6px 9px;
+}
+
+/* Banner */
+.banner {
+  flex: 1;
+  height: 417px;
+  margin-left: 15px;
+  background: url(images/banner.jpg);
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  padding-top: 165px;
+  box-sizing: border-box;
+}
+
+.banner h1 {
+  color: white;
+  font-weight: normal;
+  margin-bottom: 50px;
+}
+
+.banner a {
+  background: #e52421;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 15px 35px;
+}
